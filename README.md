@@ -38,7 +38,7 @@ Atualmente, concentro meus estudos na união entre o desenvolvimento de software
     <td>
       <img
         height="165"
-        src="https://github-stats-extended.vercel.app/api?username=nwcollasz&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_rank=true&custom_title=My%20Stats"
+        src="https://www.githubstats.tech/api/card?username=nwcollasz&theme=react&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=0&show_contributed=0&show_year=1&show_top_repo=0&show_profile=0&show_top_percent=1&contrib_stars=1username=nwcollasz&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_rank=true&custom_title=My%20Stats"
       />
     </td>
     <td>
